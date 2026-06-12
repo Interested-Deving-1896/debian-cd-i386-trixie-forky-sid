@@ -1,25 +1,75 @@
+[update-readmes]   Mode: rewrite — migrating to template structure...
 # debian-cd-i386-trixie-forky-sid
 
-Debian 32-bit x86 (i386) CD image family — all three active ports in one repo.
+[![Built with Ona](https://ona.com/build-with-ona.svg)](https://app.ona.com/#https://github.com/Interested-Deving-1896/debian-cd-i386-trixie-forky-sid)
 
-## Structure
+<!-- AI:start:what-it-does -->
+_Description pending._
+<!-- AI:end:what-it-does -->
 
-| Directory | Source repo | Debian target | Upstream branch |
-|-----------|-------------|---------------|-----------------|
-| `trixie/` | [debian-cd-i386-trixie](https://github.com/Interested-Deving-1896/debian-cd-i386-trixie) | Trixie (stable)    | `buildd/trixie` |
-| `forky/`  | [debian-cd-i386-forky](https://github.com/Interested-Deving-1896/debian-cd-i386-forky)   | Forky (testing)    | `buildd/forky`  |
-| `sid/`    | [debian-cd-i386-sid](https://github.com/Interested-Deving-1896/debian-cd-i386-sid)       | Sid (experimental) | `master`        |
+## Architecture
 
-## Purpose
+<!-- AI:start:architecture -->
+_Architecture documentation pending._
+<!-- AI:end:architecture -->
 
-Unified workspace for porting and maintaining i386 CD image support across
-the Debian release pipeline. Changes flow alongside the kernel bundle:
+## Install
+
+<!-- Add installation instructions here. This section is yours — the AI will not modify it. -->
+
+```bash
+git clone https://github.com/Interested-Deving-1896/debian-cd-i386-trixie-forky-sid.git
+cd debian-cd-i386-trixie-forky-sid
+```
+
+## Usage
+
+<!-- Add usage examples here. This section is yours — the AI will not modify it. -->
+
+## Configuration
+
+<!-- Document configuration options here. This section is yours — the AI will not modify it. -->
+
+## CI
+
+<!-- AI:start:ci -->
+_CI documentation pending._
+<!-- AI:end:ci -->
+
+## Mirror chain
+
+<!-- AI:start:mirror-chain -->
+This repo is maintained in [`Interested-Deving-1896/debian-cd-i386-trixie-forky-sid`](https://github.com/Interested-Deving-1896/debian-cd-i386-trixie-forky-sid) and mirrored through:
 
 ```
-sid/ (experimental) → forky/ (testing) → trixie/ (stable backport)
+Interested-Deving-1896/debian-cd-i386-trixie-forky-sid  ──►  OpenOS-Project-OSP/debian-cd-i386-trixie-forky-sid  ──►  OpenOS-Project-Ecosystem-OOC/debian-cd-i386-trixie-forky-sid
 ```
 
-## Upstream
+Changes flow downstream automatically via the hourly mirror chain in
+[`fork-sync-all`](https://github.com/Interested-Deving-1896/fork-sync-all).
+Direct commits to OSP or OOC are detected and opened as PRs back to `Interested-Deving-1896`.
+<!-- AI:end:mirror-chain -->
 
-All three targets track [salsa.debian.org/images-team/debian-cd](https://salsa.debian.org/images-team/debian-cd).
-Original i386 work by [piernov](https://github.com/piernov/debian-cd-i386).
+## Contributors
+
+<!-- AI:start:contributors -->
+_Contributors pending._
+<!-- AI:end:contributors -->
+
+## Origins
+
+<!-- AI:start:origins -->
+_Original project — no upstream fork._
+<!-- AI:end:origins -->
+
+## Resources
+
+<!-- AI:start:resources -->
+_No additional resource files found._
+<!-- AI:end:resources -->
+
+## License
+
+<!-- AI:start:license -->
+<!-- License not detected — add a LICENSE file to this repo. -->
+<!-- AI:end:license -->
